@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RealDeal Friday - Black Friday deals, checked by hand</title>
+<meta name="description" content="Real Black Friday and Cyber Monday 2026 deals, each checked at its store on Fri, Nov 27, 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header id="site-header">
+  <p id="brand">RealDeal <span>Friday</span></p>
+  <h1 id="page-title">Black Friday deals that are actually deals.</h1>
+  <p id="page-subtitle">Every price below was read at the store (or in the named deals source) on Black Friday, Fri, Nov 27, 2026, and each deal carries an honest verdict: a true low, a strong cut, a fair price, or a routine sale dressed up for the weekend.</p>
+  <dl id="header-stats">
+    <div><dt>Deals checked</dt><dd id="stat-deals">0</dd></div>
+    <div><dt>Stores</dt><dd id="stat-stores">0</dd></div>
+    <div><dt>Biggest cut</dt><dd id="stat-biggest">0%</dd></div>
+    <div><dt>Checked</dt><dd id="stat-checked">Fri, Nov 27, 2026</dd></div>
+  </dl>
+</header>
+
+<section id="controls" aria-label="Search and filter deals">
+  <label id="search-label">Search deals
+    <input id="search-input" type="search" placeholder="Try: OLED, AirPods, Switch, Kindle..." autocomplete="off">
+  </label>
+  <div id="category-bar" role="group" aria-label="Filter by category"></div>
+  <div id="select-row">
+    <label>Store
+      <select id="store-select"></select>
+    </label>
+    <label>Discount at least
+      <select id="discount-select">
+        <option value="0">Any discount</option>
+        <option value="20">20% off</option>
+        <option value="30">30% off</option>
+        <option value="40">40% off</option>
+        <option value="50">50% off</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort-select">
+        <option value="score">Best deal score</option>
+        <option value="discount">Biggest % off</option>
+        <option value="savings">Most dollars saved</option>
+        <option value="priceAsc">Price: low to high</option>
+        <option value="priceDesc">Price: high to low</option>
+      </select>
+    </label>
+    <label id="routine-toggle">Verdicts
+      <span id="routine-toggle-row"><input id="hide-routine" type="checkbox"> Hide routine sales</span>
+    </label>
+  </div>
+</section>
+
+<main id="deals-main">
+  <p id="results-summary" aria-live="polite"></p>
+  <div id="deal-grid"></div>
+</main>
+
+<footer id="site-footer">
+  <h2 id="how-we-check">How these deals were checked</h2>
+  <p>An agent read each price on Fri, Nov 27, 2026, either on the store's own product page or in a deals source that names the store, and recorded where and when. The card for each deal says which. Prices and stock move fast on Black Friday weekend: the store's page is the final word, and most of these sales end between Sat, Nov 28 and Mon, Nov 30, 2026.</p>
+  <p>The verdicts are ours, from the evidence on each card: "Lowest price seen" means deal trackers following that product call it a record low; "Routine sale" means the cut is real but shallow, the kind the product sees outside Black Friday too. The deal score blends the percentage off with the dollars saved, so a 60% cut on a TV outranks a 60% cut on a cable.</p>
+  <p id="colophon">RealDeal Friday is an independent deal finder. Store names belong to their owners; links go to the product at each store.</p>
+</footer>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
